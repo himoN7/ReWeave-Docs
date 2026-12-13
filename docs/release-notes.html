@@ -1,0 +1,139 @@
+<!doctype html>
+<!-- Generated from the ReWeave app's release-notes directory. See README.md. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReWeave 1.0.6 beta · Release notes</title>
+  <meta name="description" content="Draw filled rectangles, find designs by tag and build motifs from four patterns. Mechanical tests now finish in the background without blocking clicks.">
+  <link rel="canonical" href="https://himon7.github.io/ReWeave-Docs/release-notes.html">
+  <link rel="icon" href="media/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    main { width: min(65rem, 100% - 2 * var(--gutter)); margin: 0 auto; padding: calc(var(--header) + 4vw) 0 4rem; }
+    header .brand { gap: .55rem; }
+    header > a:last-child { margin-left: auto; font-size: 1rem; }
+    main a { color: var(--focus); text-underline-offset: .2em; }
+    h1 { font-size: clamp(2.65rem, 8vw, 6.25rem); line-height: 1; letter-spacing: -.055em; }
+    .swatches { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .5rem; margin: 1.8rem 0 2.2rem; border-radius: var(--radius); overflow: hidden; }
+    .swatches img { height: clamp(5.5rem, 13vw, 10rem); object-fit: cover; border-radius: 0; }
+    .versions { display: flex; flex-wrap: wrap; gap: .8rem 1.6rem; margin-bottom: 2rem; }
+    .meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; color: var(--quiet); font-size: .96rem; }
+    .meta strong { color: var(--focus); }
+    h2 { font-size: clamp(2.1rem, 5vw, 3.75rem); line-height: 1.08; letter-spacing: -.04em; }
+    .summary { font-size: clamp(1.2rem, 2.4vw, 1.6rem); max-width: 47ch; margin: 1rem 0 2rem; }
+    .changes { display: grid; grid-template-columns: 28% 1fr; gap: 4%; border-top: 1px solid var(--line); padding: 1.8rem 0; }
+    h3, ul { margin: 0; }
+    h3 { font-size: 1.4rem; letter-spacing: -.025em; line-height: 1.2; font-weight: 600; }
+    ul { padding-left: 1.1rem; max-width: 66ch; }
+    li { padding-left: .4rem; line-height: 1.55; }
+    li + li { margin-top: .9rem; }
+    li::marker { color: var(--focus); }
+    article + article, #earlier { margin-top: 3rem; }
+    #earlier h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); margin-bottom: 1.25rem; }
+    @media (max-width: 700px) {
+      .changes { display: block; padding: 1.35rem 0; }
+      h3 { margin-bottom: 1rem; }
+      .swatches { margin: 1.25rem 0 1.6rem; gap: .25rem; }
+    }
+    @media print {
+      header, footer, .versions, .swatches, .skip { display: none; }
+      main { width: 100%; padding: 0; }
+      h2, h3 { break-after: avoid; }
+      li { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#notes">Skip to release notes</a>
+  <header>
+    <a class="brand" href="./"><img src="media/logo.png" width="28" height="28" alt="">ReWeave</a>
+    <a href="00-INDEX.html">Documentation</a>
+  </header>
+  <main id="notes">
+    <h1>Release notes</h1>
+    <div class="swatches" aria-hidden="true">
+      <img src="media/email-v0.9/swatch-denim-twill.jpg" alt="">
+      <img src="media/email-v0.9/swatch-autumn-herringbone.jpg" alt="">
+      <img src="media/email-v0.9/swatch-ocean-diamond.jpg" alt="">
+    </div>
+    <div class="versions"><a href="#v1-0-6">1.0.6 beta</a> <a href="#earlier">From 0.9.0 to 1.0.5</a></div>
+    <article id="v1-0-6" aria-labelledby="v1-0-6-title">
+      <div class="meta"><strong>Preview</strong> Exploration edition <time datetime="2026-12-13">13 December 2026</time></div>
+      <h2 id="v1-0-6-title">ReWeave 1.0.6 beta</h2>
+      <p class="summary">Draw filled rectangles, find designs by tag and build motifs from four patterns. Mechanical tests now finish in the background without blocking clicks.</p>
+      <div class="changes">
+        <h3>Design and the Fabric library</h3>
+        <ul>
+          <li>Press R in the default shortcut profile, then drag across the grid to fill a rectangle. Rectangle replaces Line. Straight remains available for straight strokes.</li>
+          <li>Add several tags to a saved design, reuse existing tags and edit its name or category later. Search for a material, season or collection in the Designs tab.</li>
+          <li>Design, Hand Weaving and Geometry now share the Fabric browser. Find your patterns, palettes, layouts and saved designs across workspaces.</li>
+          <li>Threading and treadling stay aligned with centered drafts. The Pattern menu shows a larger preview, and toolbars and touch controls fit smaller windows.</li>
+        </ul>
+      </div>
+      <div class="changes">
+        <h3>Weaver</h3>
+        <ul>
+          <li>Keep Chat beside the draft, then switch to Generate for a larger working area. Your conversation stays in place.</li>
+          <li>Choose a single repeat or a motif grid in the generator sidebar. Adjust ends, picks, symmetry and warp-up share. Reuse a seed to revisit a variation.</li>
+          <li>Assign patterns A through D to cells in the motif grid. Rotate individual patterns and inspect the larger preview before applying or saving.</li>
+        </ul>
+      </div>
+      <div class="changes">
+        <h3>Yarns and cloth previews</h3>
+        <ul>
+          <li>Browse cards showing yarn count, fiber and color. Switch between presets, your own yarns and drafts, then filter by fiber, structure, process or end use.</li>
+          <li>On narrow screens the catalog slides over the work area and the editor moves below the preview. Units and validation messages appear beside the relevant fields.</li>
+          <li>Geometry reuses calculations across the cloth image to speed up detailed 2D previews, especially on larger drafts.</li>
+        </ul>
+      </div>
+      <div class="changes">
+        <h3>Home, Guides and Settings</h3>
+        <ul>
+          <li>Resume a recent project from Home, start a new one or jump to a guide. Removing an item from Recents leaves the project file in place.</li>
+          <li>Search Guides by task, keyboard shortcut or file type. On smaller screens, use On this page to jump between sections.</li>
+          <li>Open the Fiberworks and ArahWeave migration guides offline. They explain how to transfer a WIF file, review loom limits and preview the import.</li>
+          <li>Search Settings across sections and jump directly to the highlighted control. About shows the installed version and corrected support links. The file reference uses the Windows icons for .reweave and .wif.</li>
+        </ul>
+      </div>
+      <div class="changes">
+        <h3>Mechanical tests</h3>
+        <ul>
+          <li>After you chose Run in background, the window could stop accepting clicks near the end of a strain test. Some runs appeared stuck at step 80 of 90. The task now clears when the test finishes, and you can start the next test.</li>
+        </ul>
+      </div>
+      <div class="changes">
+        <h3>Crash reports</h3>
+        <ul>
+          <li>After an unexpected exit, review a local summary in Settings → Privacy. ReWeave keeps the ten most recent reports locally. Nothing is sent automatically.</li>
+          <li>Choose an email draft or a GitHub issue draft. Opening a GitHub draft shares the summary with GitHub. Submitting the issue makes it public.</li>
+        </ul>
+      </div>
+      <div class="changes">
+        <h3>Store updates in testing</h3>
+        <ul>
+          <li>We’re testing an update notice in the title bar for eligible Microsoft Store installations. You can check manually in Settings → About, defer an optional update or switch off optional reminders.</li>
+          <li>Before installation, ReWeave asks you to save open projects. Installation and restart still need verification through a Microsoft Store test flight.</li>
+        </ul>
+      </div>
+    </article>
+    <section id="earlier">
+      <h2>From 0.9.0 to 1.0.5</h2>
+      <ul>
+        <li>Turn on Hand Weaving in Settings → General for a draft editor and live cloth preview in one workspace. Turn it off to bring Design and Geometry back to navigation. Your project stays in its original format.</li>
+        <li>Layered drafts retain more of their editing state across saves and workspace changes. Autosave and recovery include layered edits.</li>
+        <li>WIF import better preserves lift plans, loom details and color sequences. For supported repeating drafts, choose between editing the repeat and opening the full draft.</li>
+        <li>Start with 30 Open WIF structure templates and apply your own yarns and colors. The textile library includes at least 500 palettes. Try variations and save color layouts without redrawing the weave.</li>
+        <li>Use offline Weaver prompts or a configured provider, review proposals before applying them and reopen saved drafts. Design shortcuts include an optional Fiberworks-inspired profile.</li>
+        <li>Follow eligible mechanical tests in Tasks, cancel a run or continue working while it runs. Changes to the source can invalidate an older result.</li>
+        <li>Project saves and recovery are more reliable. Windows Explorer shows project icons and previews. Windows desktop packages support x86, x64 and ARM64.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <a href="./">ReWeave home</a>
+    <a href="support.html">Support</a>
+    <a href="privacy-policy.html">Privacy</a>
+  </footer>
+</body>
+</html>

@@ -50,6 +50,7 @@ for (const name of files) {
 
 ## On this site
 
+- [Release notes](release-notes.html)
 - [Privacy policy](privacy-policy.md)
 - [Data disclosure](data-disclosure.md)
 - [Support](support.html)
