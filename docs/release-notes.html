@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ReWeave 1.0.7 beta · Release notes</title>
-  <meta name="description" content="Draw filled rectangles, find designs by tag and build motifs from four patterns. Mechanical tests now finish in the background without blocking clicks.">
+  <title>ReWeave 1.0.8 beta · Release notes</title>
+  <meta name="description" content="Geometry keeps long color repeats and saved threading intact. The Workbench 3D view now starts with the Windows UTF-8 option enabled.">
   <link rel="canonical" href="https://himon7.github.io/ReWeave-Docs/release-notes.html">
   <link rel="icon" href="media/logo.png">
   <link rel="stylesheet" href="style.css">
@@ -58,7 +58,27 @@
       <img src="media/email-v0.9/swatch-autumn-herringbone.jpg" alt="">
       <img src="media/email-v0.9/swatch-ocean-diamond.jpg" alt="">
     </div>
-    <div class="versions"><a href="#v1-0-7">1.0.7 beta</a> <a href="#earlier">From 0.9.0 to 1.0.5</a></div>
+    <div class="versions"><a href="#v1-0-8">1.0.8 beta</a> <a href="#v1-0-7">1.0.7 beta</a> <a href="#earlier">From 0.9.0 to 1.0.5</a></div>
+    <article id="v1-0-8" aria-labelledby="v1-0-8-title">
+      <div class="meta"><strong>Preview</strong> Exploration edition <time datetime="2026-12-13">13 December 2026</time></div>
+      <h2 id="v1-0-8-title">ReWeave 1.0.8 beta</h2>
+      <p class="summary">Geometry keeps long color repeats and saved threading intact. The Workbench 3D view now starts with the Windows UTF-8 option enabled.</p>
+      <div class="changes">
+        <h3>Geometry and colorways</h3>
+        <ul>
+          <li>The 2D and 3D sidebars now keep color repeats longer than 64 threads. A 192-thread Buffalo Check, for example, keeps all six color bands in both directions.</li>
+          <li>Reopening a long color repeat takes less time and memory. Expand Warp or Weft to see the individual thread colors.</li>
+          <li>Reopening a project and editing its colors now preserves the saved shaft count and threading, even when the draft has no matching library pattern.</li>
+        </ul>
+      </div>
+      <div class="changes">
+        <h3>Workbench and navigation</h3>
+        <ul>
+          <li>Fixed a startup error that could leave the 3D view blank in Mechanical tests when Windows used UTF-8 as the system code page. You can leave that Windows setting enabled.</li>
+          <li>Improved how tab rows appear after a panel reopens, including the Designs and Pattern tabs in the Fabric library.</li>
+        </ul>
+      </div>
+    </article>
     <article id="v1-0-7" aria-labelledby="v1-0-7-title">
       <div class="meta" id="v1-0-6"><strong>Preview</strong> Exploration edition <time datetime="2026-12-13">13 December 2026</time></div>
       <h2 id="v1-0-7-title">ReWeave 1.0.7 beta</h2>
